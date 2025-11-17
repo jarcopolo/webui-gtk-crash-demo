@@ -16,9 +16,9 @@ pub fn build(b: *std.Build) void {
         .optimize = optimize,
     });
 
-    // https://github.com/fabioarnold/nfd-zig
-    const nfd = b.dependency("nfdzig", .{}).module("nfd");
-    exe.root_module.addImport("nfd", nfd);
+    // https://github.com/ttytm/osdialog-zig
+    const osdialog = b.dependency("osdialog", .{}).module("osdialog");
+    exe.root_module.addImport("osdialog", osdialog);
 
     // Removing these ↓ causes program to run normally
     const zig_webui = b.dependency("zig_webui", .{

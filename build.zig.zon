@@ -10,9 +10,9 @@
     .minimum_zig_version = "0.14.1",
 
     .dependencies = .{
-        .nfdzig = .{
-            .url = "https://github.com/fabioarnold/nfd-zig/archive/master.tar.gz",
-            .hash = "nfdzig-0.1.0-11fxvN6IBgD5rvvfjrw1wPqibMsbUJ-h2ZcGR6FOEvrm",
+        .osdialog = .{
+            .url = "https://github.com/ttytm/osdialog-zig/archive/main.tar.gz",
+            .hash = "osdialog-0.1.0-AAAAAIUUAADnAYgpZBGt7g7mCiEZ3ypLe8afIpFDV52A",
         },
         .zig_webui = .{
             .url = "https://github.com/webui-dev/zig-webui/archive/main.tar.gz",
